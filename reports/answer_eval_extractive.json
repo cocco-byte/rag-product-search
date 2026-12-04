@@ -1,0 +1,9 @@
+{
+  "mode": "extractive",
+  "queries": 60,
+  "citation_precision": 0.917,
+  "citation_exact_rate": 0.533,
+  "citation_validity": 1.0,
+  "numeric_grounding": 1.0,
+  "faithfulness": null
+}
